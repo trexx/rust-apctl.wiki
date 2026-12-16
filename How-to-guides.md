@@ -17,6 +17,10 @@ anything.
 
 - [How to compare apctl with your controller in shadow mode](How-to-compare-apctl-with-your-controller-in-shadow-mode)
 
+## Tuning the radios
+
+- [How to let Channel AI change widths and power](How-to-let-Channel-AI-change-widths-and-power)
+
 ## Keeping it running
 
 - [How to back up and restore apctl](How-to-back-up-and-restore-apctl)

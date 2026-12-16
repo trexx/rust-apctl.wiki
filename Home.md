@@ -3,7 +3,7 @@ Application on sites that have only UniFi APs. It is a single Rust binary with a
 web UI, and it stores everything in SQLite. It speaks the APs' own inform protocol, so the
 APs need no changes.
 
-![Overview](https://github.com/trexx/rust-apctl/raw/9515b3ae7a77af4423d7166880ab88ea5fcab052/docs/screenshots/overview.png)
+![Overview](https://github.com/trexx/rust-apctl/raw/b45d1606f0aa6c6fd31e858038666b85d722efc6/docs/screenshots/overview.png)
 
 The documentation has four parts, plus one for people who work on apctl itself.
 
@@ -16,8 +16,8 @@ site, so you need no APs and nothing you do there reaches a real network.
 
 Directions for getting apctl running and keeping it running: installing it with Docker or
 on Kubernetes, moving a site over from the UniFi Network Application or starting a new
-one, checking apctl against your site before you switch, and backups, logins and
-recovery.
+one, checking apctl against your site before you switch, letting Channel AI tune widths and
+power, and backups, logins and recovery.
 
 ## [Reference](Reference)
 
@@ -28,8 +28,8 @@ images, and what apctl supports.
 ## [Explanation](Explanation)
 
 Background to read away from the keyboard: how apctl takes the place of the other
-controller, why shadow mode exists, why apctl ends itself to be restarted, and where its
-secrets live.
+controller, why shadow mode exists, how Channel AI decides, what DFS channels ask of an
+AP, why apctl ends itself to be restarted, and where its secrets live.
 
 ## [Development](Development)
 
