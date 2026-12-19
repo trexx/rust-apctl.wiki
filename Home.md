@@ -3,7 +3,7 @@ Application on sites that have only UniFi APs. It is a single Rust binary with a
 web UI, and it stores everything in SQLite. It speaks the APs' own inform protocol, so the
 APs need no changes.
 
-![Overview](https://github.com/trexx/rust-apctl/raw/dc7951babc6529643ac16182ebb4e74a78e11fdf/docs/screenshots/overview.png)
+![Overview](https://github.com/trexx/rust-apctl/raw/337134c5a6b36d33b002eb6d2293dca6d7d36d67/docs/screenshots/overview.png)
 
 The documentation has four parts, plus one for people who work on apctl itself.
 
