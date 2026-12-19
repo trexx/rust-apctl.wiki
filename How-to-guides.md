@@ -21,6 +21,10 @@ anything.
 
 - [How to let Channel AI change widths and power](How-to-let-Channel-AI-change-widths-and-power)
 
+## Looking into a problem
+
+- [How to capture an AP's traffic](How-to-capture-an-AP's-traffic)
+
 ## Keeping it running
 
 - [How to back up and restore apctl](How-to-back-up-and-restore-apctl)
