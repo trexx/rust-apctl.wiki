@@ -24,6 +24,7 @@ anything.
 ## Looking into a problem
 
 - [How to capture an AP's traffic](How-to-capture-an-AP's-traffic)
+- [How to read a client's link detail](How-to-read-a-client's-link-detail)
 
 ## Keeping it running
 
