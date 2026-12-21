@@ -25,6 +25,7 @@ anything.
 
 - [How to capture an AP's traffic](How-to-capture-an-AP's-traffic)
 - [How to read a client's link detail](How-to-read-a-client's-link-detail)
+- [How to watch a radio's spectrum](How-to-watch-a-radio's-spectrum)
 
 ## Keeping it running
 
